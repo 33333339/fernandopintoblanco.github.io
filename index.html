@@ -89,6 +89,46 @@ footer{
     margin-top:15px;
 }
 
+.mapa-viajes {
+    position: relative;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.mapa-viajes img {
+    width: 100%;
+    display: block;
+}
+
+.punto {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #d62828;
+    border-radius: 50%;
+    border: 2px solid white;
+    transform: translate(-50%, -50%);
+    transition: 0.3s;
+}
+
+.punto:hover {
+    transform: translate(-50%, -50%) scale(1.4);
+    background: gold;
+}
+.marruecos {
+    left: 43%;
+    top: 39%;
+}
+
+.india {
+    left: 65%;
+    top: 46%;
+}
+
+.colombia {
+    left: 27%;
+    top: 50%;
+}
 
 </style>
 </head>
@@ -339,7 +379,21 @@ E ti, de que vés padecendo?
     <p>
         Una selección de fotografías realizadas durante mis viajes de investigación
         y trabajo de campo en distintos continentes y países.
+        Pulse sobre un destino para acceder a la galería correspondiente.
     </p>
+
+    <div class="mapa-viajes">
+
+        <img src="imagenes/mapamundi.png" alt="Mapa de viajes">
+
+        <a href="#" class="punto marruecos" title="Marruecos"></a>
+
+        <a href="#" class="punto india" title="India"></a>
+
+        <a href="#" class="punto colombia" title="Colombia"></a>
+
+    </div>
+
 </section>
 
 <section id="contacto">
@@ -351,11 +405,12 @@ E ti, de que vés padecendo?
         <p>
             Correo electrónico:
              ferpinbla@gmail.com
-        </p>
- Instagram:
-    <a href="https://www.instagram.com/viajeschamanicos" target="_blank">
-        @viajeschamanicos
-    </a>
+        <p>
+Instagram:
+<a href="https://www.instagram.com/viajeschamanicos"
+   target="_blank">
+   @viajeschamanicos
+</a>
 </p>
     </div>
 
